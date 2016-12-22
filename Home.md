@@ -1,4 +1,8 @@
 # QuickCraft Wiki
+# For help, check the readme file
+
+**WHAT IS IT?**
+QuickCraft is a script created for the Bukkit/Spigot plugin Skript. 
 
 **WHAT DOES IT DO?**
   - Quickly craft items using what you have in your inventory. No need to remember recipes!
