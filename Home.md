@@ -3,6 +3,11 @@
 **WHAT DOES IT DO?**
   - Quickly craft items using what you have in your inventory. No need to remember recipes!
 
+**WHY SHOULD I USE THIS INSTEAD OF FASTCRAFT+ ON SPIGOT?**
+  - This gives you the ability to add 1, 2, 3, 4, 5, or all items to the script.
+  - You don't have to wait on a developer to add custom items.
+  - Custom items can be added!!! 
+
 **USAGE:**
   - Shift+RightClick a crafting table to open the GUI. (If "sneakRightClick" is set to TRUE in the plugin config.yml)
 
